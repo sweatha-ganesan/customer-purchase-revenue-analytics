@@ -175,23 +175,9 @@ try:
 
     st.write("### Monthly Revenue Trends")
 
-    fig, ax = plt.subplots(figsize=(12, 5))
-
-    ax.plot(
-        monthly_revenue["Month"],
-        monthly_revenue["TotalValue"],
-        marker="o",
-        linewidth=2
-    )
-
-    ax.set_title("Monthly Revenue Trend")
-    ax.set_xlabel("Month")
-    ax.set_ylabel("Total Revenue")
-    plt.xticks(rotation=45)
-    plt.tight_layout()
-
-    st.pyplot(fig)
-    plt.close(fig)
+    st.line_chart(
+    monthly_revenue.set_index("Month")["TotalValue"]
+)
         # Regional Performance
     regional_revenue = (
         transactions_df
