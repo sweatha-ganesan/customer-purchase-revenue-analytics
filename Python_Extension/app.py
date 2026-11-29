@@ -15,7 +15,7 @@ st.caption("Interactive Business Performance Dashboard")
 
 @st.cache_data
 def load_data():
-    file_path = "../data/Customer_Purchase_Revenue_Analytics.xlsx"
+    file_path = "../Customer_Purchase_Revenue_Analytics.xlsx"
 
     customers = pd.read_excel(file_path, sheet_name="Customers")
     products = pd.read_excel(file_path, sheet_name="Products")
