@@ -168,15 +168,10 @@ Customer-Purchase-Revenue-Analytics/
 ├── README.md
 │
 └── Python_Extension/
-    ├── data/
-    │   └── Customer_Purchase_Revenue_Analytics.xlsx
-    ├── notebooks/
-    │   └── Customer_Analytics_EDA.ipynb
-    ├── app/
-    │   └── app.py
+    ├── Customer_Analytics_EDA.ipynb
+    ├── app.py
     └── requirements.txt
 ```
-
 ## Running the Streamlit Application
 
 1. Clone or download the repository.
