@@ -159,21 +159,7 @@ try:
 
     st.write("### Revenue by Product Category")
 
-    fig, ax = plt.subplots(figsize=(9, 5))
-
-    ax.bar(
-        category_revenue.index,
-        category_revenue.values,
-        edgecolor="black"
-    )
-
-    ax.set_ylabel("Total Revenue")
-    ax.set_xlabel("Product Category")
-    ax.set_title("Revenue by Product Category")
-
-    plt.tight_layout()
-    st.pyplot(fig)
-    plt.close(fig)
+    st.bar_chart(category_revenue)
         # Monthly Revenue Trends
     monthly_revenue = (
         transactions_df
