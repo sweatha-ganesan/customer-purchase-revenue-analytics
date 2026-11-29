@@ -18,6 +18,11 @@ The objective is to understand customer purchasing behaviour and evaluate overal
 - How much revenue comes from repeat versus one-time customers?
 - How long does it take customers to make their first purchase?
 - How frequently do repeat customers purchase again?
+### 🚀 Live Dashboard
+
+Explore the deployed interactive dashboard:
+
+[**Open Customer Purchase & Revenue Analytics Dashboard**](https://customer-purchase-revenue-analytics-eefukwxwrgk5q83vc8t3jz.streamlit.app/)
 
 ## Dataset Description
 
