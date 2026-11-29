@@ -192,22 +192,7 @@ try:
     )
 
     st.write("### Revenue by Region")
-
-    fig, ax = plt.subplots(figsize=(9, 5))
-
-    ax.bar(
-        regional_revenue.index,
-        regional_revenue.values,
-        edgecolor="black"
-    )
-
-    ax.set_title("Revenue Contribution by Region")
-    ax.set_xlabel("Region")
-    ax.set_ylabel("Total Revenue")
-
-    plt.tight_layout()
-    st.pyplot(fig)
-    plt.close(fig)
+    st.bar_chart(regional_revenue)
         # Data Quality Note
     st.write("### Data Quality Note")
 
