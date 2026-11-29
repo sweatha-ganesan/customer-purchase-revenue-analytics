@@ -140,7 +140,9 @@ try:
     ax.set_ylabel("Product")
 
     plt.tight_layout()
-    st.pyplot(fig)
+    st.bar_chart(
+    product_performance.set_index("ProductName")["TotalRevenue"]
+)
     plt.close(fig)
         # Category Performance
     category_revenue = (
